@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="cp_1.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+</html>
+<body>
+    <div class="container" id="main-container">
+        <h1>Contact Form</h1>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="username">Your Name</label>
+                <div class="tooltip" id="tooltip-username">Enter your full name</div>
+                <input type="text" id="username" name="username" data-tooltip="Enter your full name">
+                <div class="error-message" id="error-username">Name is required</div>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <div class="tooltip" id="tooltip-email">Enter a valid email address</div>
+        <input type="emial" id="email" name="email" data-tooltip="Enter a valid email address">
+        <div class="error-message" id="error-emial">Valid email is required</div>
+    </div>
+
+    <div class="form-group">
+        <label for="comments">Comments</label>
+        <div class="tooltip" id="tooltip-comments">Write a comment</div>
+        <textarea id="comments" name="comments" data-tooltip="Write a comment"></textarea>
+        <div class="char-counter" id="char-counter">0 / 500 characters</div>
+        <div class="error-message" id="error-comments">Comment is required</div>
+    </div>
+
+    <button type="submit">Submit</button>
+    </form>
+
+    <div id="feedback-display">
+        <h2>Submitted Feedback</h2>
+        <div class="empty-state">No comment was written</div>
+        </div>
+    </div>
+</body>
